@@ -68,3 +68,6 @@ Browsers cannot connect to Oracle directly, so the Node.js API in `app/server.js
 - [Normalization, 1NF to BCNF](docs/normalization.md)
 - [Test plan and results](docs/testing.md)
 - `sql/tests.sql` checks referential integrity and constraints; `sql/commands_demo.sql` demonstrates the SQL command types.
+
+## Copyright
+Copyright (c) 2026 Faisal Mohammed Al-Faifi, Anas Hamood Ballah, Sultan Hasan Hakami. All rights reserved. See [LICENSE](LICENSE).
