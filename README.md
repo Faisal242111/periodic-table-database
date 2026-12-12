@@ -3,8 +3,8 @@
 Database Systems course project, Jazan University.
 An Oracle database of the 118 elements and common compounds, with a website that searches and displays the relationships between them.
 
-**Team:** فيصل، فيفي، أنس بله، سلطان حكمي  
-**Supervisor:** الدكتور حسن عتودي
+**Team:** فيصل محمد الفيفي، أنس حمود بله، سلطان حسن حكمي  
+**Supervisor:** الدكتور حسين الحسن عتودي
 
 ## Features
 - 118 elements and 27+ common compounds (water, salt, glucose, aspirin, caffeine, and more)
